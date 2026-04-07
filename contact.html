@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Marnel Castillanes</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <span class="logo">Marnel Castillanes</span>
+    <span class="hamburger" id="hamburger">☰</span>
+    <div class="nav-links">
+      <a href="index.html"><i class="fas fa-house-user"></i> Home</a>
+      <a href="about.html"><i class="fas fa-id-badge"></i> About</a>
+      <a href="skills-projects.html"><i class="fas fa-laptop-code"></i> Skills & Projects</a>
+      <a href="gallery.html"><i class="fas fa-images"></i> Gallery</a>
+      <a href="contact.html"><i class="fas fa-envelope-open-text"></i> Contact</a>
+    </div>
+  </nav>
+
+  <!-- Interactive Box Contact Section -->
+  <section class="page-section">
+    <div class="interactive-box contact-box">
+      <h1>Contact Me</h1>
+      <p>Have a project in mind? Send me a message or reach me directly via email or phone!</p>
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <p><i class="fas fa-envelope"></i> Email: <a href="mailto:castillanesmarnel3@gmail.com">castillanesmarnel3@gmail.com</a></p>
+        <p><i class="fas fa-phone"></i> Phone: <a href="tel:+6309361763172">+63 09361763172</a></p>
+      </div>
+
+      <!-- Contact Form -->
+      <form action="https://formspree.io/f/mbdpwwlv" method="POST" class="contact-form">
+        <label for="name">Name <span>*</span></label>
+        <input type="text" id="name" name="name" required placeholder="Your full name">
+
+        <label for="email">Email <span>*</span></label>
+        <input type="email" id="email" name="email" required placeholder="Your email address">
+
+        <label for="message">Message <span>*</span></label>
+        <textarea id="message" name="message" required placeholder="Write your message here..." rows="5"></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Marnel Castillanes. All Rights Reserved.</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
